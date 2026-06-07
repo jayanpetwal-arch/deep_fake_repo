@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and local environments
+.env
+.venv
+venv/
+ENV/
+.streamlit/
+
+# Large archives and temporary folders
+results.zip
+temp_upload.jpg
+live_upload_query.jpg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Exclude training dataset to keep repo light
+results/deepfake_data/
+results/.gradio/
+results/__huggingface_repos__.json
